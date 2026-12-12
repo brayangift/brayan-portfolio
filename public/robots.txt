@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://brayan-portfolio-tau.vercel.app/sitemap.xml
